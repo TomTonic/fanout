@@ -11,3 +11,5 @@ changelog_sources:
     url: https://github.com/coredns/coredns/releases
   - module: github.com/quic-go/quic-go
     url: https://github.com/quic-go/quic-go/releases
+  - module: github.com/miekg/dns
+    url: https://github.com/miekg/dns/tags
